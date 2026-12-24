@@ -651,6 +651,23 @@ function Portfolio() {
           techs="Wordpress, JavaScript, VScode"
           click="live website"
         />
+
+        <hr class="my-10 h-px border-none bg-neutral-400" />
+
+        <Work
+          title="Talent First"
+          span="Corporate Website"
+          imgurl={require("../assests/images/web-talent-first.png")}
+          alt="web-talent-first"
+          weburl="https://www.talentfirst.co.th/"
+          design="client"
+          dev="me"
+          page="_blank"
+          period="2026"
+          techs="Wordpress, JavaScript, VScode"
+          click="live website"
+        />
+
         <hr class="my-10 h-px border-none bg-neutral-400" />
 
         <Work
